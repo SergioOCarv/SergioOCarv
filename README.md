@@ -4,6 +4,11 @@
 - 💞️ Procuro colaborar com pessoas interessadas em back-end.
 - 📫 Após mais de 25 anos na área de gerenciamento de processos e Gerenciamento de implementações de projetos na área de Servidores Microsoft e redes de computadores, me entusiasmei com a programação após o curso "Academia Java" na Globalcode.
 
+### 🛠️ Projetos
+
+- **[Bom Bocado](https://github.com/SergioOCarv/Receitas)**: livro de receitas para Android. Você compartilha um post do Instagram, um vídeo do YouTube ou uma página de receita, e a IA monta a receita com ingredientes e modo de preparo. Em construção.
+- **ERP-IPSim** (repositório privado): sistema de gestão da IPSim. Faz o fechamento do mês, emite NFS-e no padrão nacional e gera os boletos.
+
 ##
 
 <a href="https://www.instagram.com/sergioocarv/">
@@ -65,4 +70,8 @@
   <img align="center" alt="VS Code" title="VS Code" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg">
 </p>
 
-<img src="https://github.com/SergioOCarv/SergioOCarv/blob/main/grid-snake.svg" alt="Snake animation" style="max-width: 100%;">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SergioOCarv/SergioOCarv/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SergioOCarv/SergioOCarv/output/github-snake.svg">
+  <img alt="Cobrinha comendo as contribuições do ano" src="https://raw.githubusercontent.com/SergioOCarv/SergioOCarv/output/github-snake.svg">
+</picture>
