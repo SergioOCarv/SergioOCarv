@@ -1,0 +1,32 @@
+# Refaz todo dia a animação da cobrinha com as contribuições reais do perfil.
+# As imagens ficam no branch "output", usado pelo README.
+name: Cobrinha das contribuições
+
+on:
+  schedule:
+    - cron: "0 9 * * *" # todo dia às 6h de Brasília
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg
+            dist/github-snake-dark.svg?palette=github-dark
+
+      - uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
