@@ -6,8 +6,9 @@
 
 ### 🛠️ Projetos
 
-- **[Bom Bocado](https://github.com/SergioOCarv/Receitas)**: livro de receitas para Android. Você compartilha um post do Instagram, um vídeo do YouTube ou uma página de receita, e a IA monta a receita com ingredientes e modo de preparo. Em construção.
-- **ERP-IPSim** (repositório privado): sistema de gestão da IPSim. Faz o fechamento do mês, emite NFS-e no padrão nacional e gera os boletos.
+- **[Bom Bocado](https://github.com/SergioOCarv/Receitas)**: livro de receitas para Android. Você compartilha um post do Instagram, um vídeo do YouTube ou uma página de receita, e a IA monta a receita com ingredientes e modo de preparo. Também lê fotos de receitas impressas ou escritas à mão. Dá para criar livros com a família, mandar a receita como imagem no WhatsApp e abrir sem internet as que você já viu. Pronto e no ar, com acesso por convite.
+- **ERP-IPSim** (repositório privado): sistema de gestão da IPSim. No fechamento do mês, um clique emite as NFS-e no padrão nacional, gera os boletos e deixa os e-mails dos clientes prontos para revisão. As fichas de atendimento, o financeiro e os contratos já estão construídos e vão substituir o sistema antigo.
+- **D+ Agenda** (repositório privado): agenda e gestão para salões, barbearias e manicures, por assinatura mensal. Já tem a agenda da equipe, o cadastro de serviços e horários e uma página própria para cada salão. Em construção: ainda faltam o cadastro do salão pelo site e o agendamento pelo celular do cliente.
 
 ##
 
